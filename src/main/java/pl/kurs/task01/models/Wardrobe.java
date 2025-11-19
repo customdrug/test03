@@ -103,7 +103,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private int index = 0;
 
                 @Override
@@ -146,7 +146,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private int index = 0;
 
                 @Override
@@ -194,7 +194,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private int index = 0;
 
                 @Override
@@ -246,7 +246,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private int index = 0;
 
                 @Override
@@ -301,7 +301,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private int index = 0;
 
                 @Override
@@ -365,7 +365,7 @@ public class Wardrobe implements Iterable<Clothing>, Serializable {
 
         @Override
         public Iterator<T> iterator() {
-            return new Iterator<T>() {
+            return new Iterator<>() {
                 private Node<T> current = head;
 
                 @Override

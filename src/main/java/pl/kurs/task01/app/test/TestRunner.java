@@ -86,10 +86,11 @@ public class TestRunner {
         System.out.println();
         System.out.println("sprawdzenie czy po zaladowaniu pliku wszystko działa");
 
-        for (Clothing c : wardrobeFromFile){
-            System.out.println(c);
+        if (wardrobeFromFile != null) {
+            for (Clothing c : wardrobeFromFile){
+                System.out.println(c);
+            }
         }
-
 
 
     }

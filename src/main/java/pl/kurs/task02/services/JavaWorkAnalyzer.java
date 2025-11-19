@@ -64,11 +64,13 @@ public class JavaWorkAnalyzer {
         if (!directory.isDirectory())
             throw new RuntimeException("Dany plik nie jest folderem!");
         File[] filesArray = directory.listFiles();
-        for (File f : filesArray) {
-            if (f.isDirectory()) {
-                findJavaFiles(f, list);
-            } else if (f.getName().endsWith(".java")) {
-                list.add(f);
+        if (filesArray != null) {
+            for (File f : filesArray) {
+                if (f.isDirectory()) {
+                    findJavaFiles(f, list);
+                } else if (f.getName().endsWith(".java")) {
+                    list.add(f);
+                }
             }
         }
     }

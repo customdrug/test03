@@ -10,7 +10,7 @@ public class IO {
 
         try(
         FileOutputStream fos = new FileOutputStream(wardrobeFileName);
-        ObjectOutputStream oos = new ObjectOutputStream(fos);
+        ObjectOutputStream oos = new ObjectOutputStream(fos)
         ) {
             oos.writeObject(wardrobe);
         } catch (IOException e){
@@ -21,10 +21,9 @@ public class IO {
     public static Wardrobe loadFromFile(String wardrobeFileNameToLoad){
         try(
         FileInputStream fis =  new FileInputStream(wardrobeFileNameToLoad);
-        ObjectInputStream ois = new ObjectInputStream(fis);
+        ObjectInputStream ois = new ObjectInputStream(fis)
                 ) {
-            Wardrobe wardrobe =(Wardrobe) ois.readObject();
-            return wardrobe;
+            return (Wardrobe) ois.readObject();
         } catch (IOException | ClassNotFoundException e){
             e.printStackTrace();
             return null;
