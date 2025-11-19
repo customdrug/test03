@@ -33,7 +33,7 @@ public class TaskRunner {
         //jeśli zależałoby nam na uzyskaniu dostępu do obiektu mapy do innych uzytecznosci lub testów(tylko do sprawdzania
         //bo zrobiłem je niemutowalne) Zrobiłbym to tak, że metoda countCreatedFilesByTheDayOfWeek() byłaby publiczna,
         // utworzył obiekt mapy, zmienił metode printprintWeeklyWorkSummary() aby nie tworzyła obiektu mapy wewnątrz i
-        // w argumencie przekazywała te mape zamiast File directory albo po prostu zrobił for each po prostu na mapie.
+        // w argumencie przekazywała te mape zamiast File directory
 
 
 
